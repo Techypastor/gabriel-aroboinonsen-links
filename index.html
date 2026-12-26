@@ -41,7 +41,7 @@
     --toast-bg:#10233f;
     --toast-ink:#ffffff;
     --toast-shadow:0 14px 36px rgba(16,35,63,.28);
-    --portrait-shadow:0 14px 34px rgba(16,35,63,.18),0 0 0 7px rgba(47,123,255,.14);
+    --portrait-shadow:0 0 0 4px rgba(255,215,0,.35),0 0 28px 8px rgba(255,196,0,.55),0 0 64px 18px rgba(255,170,0,.28),0 14px 34px rgba(16,35,63,.18);
     --book-border:rgba(29,111,224,.35);
     --book-shadow:0 14px 28px rgba(16,35,63,.22);
     --featured-shadow:0 12px 30px rgba(29,111,224,.30);
@@ -76,7 +76,7 @@
       --toast-bg:#0e2244;
       --toast-ink:#f2f6fd;
       --toast-shadow:0 14px 36px rgba(0,0,0,.55);
-      --portrait-shadow:0 14px 38px rgba(0,0,0,.5),0 0 0 7px rgba(47,123,255,.10);
+      --portrait-shadow:0 0 0 4px rgba(255,225,120,.45),0 0 32px 10px rgba(255,200,40,.65),0 0 76px 22px rgba(255,170,0,.35),0 14px 38px rgba(0,0,0,.5);
       --book-border:rgba(96,165,250,.5);
       --book-shadow:0 14px 28px rgba(0,0,0,.5);
       --featured-shadow:0 12px 30px rgba(47,123,255,.28);
@@ -103,12 +103,8 @@
   .portrait{
     width:118px;height:118px;margin:0 auto;
     border-radius:50%;padding:4px;
-    background:conic-gradient(from 210deg,#7a4d00,#d4af37 22%,#fff3b0 38%,#b8860b 55%,#ffe680 74%,#7a4d00);
-    box-shadow:
-      0 0 0 2px rgba(255,226,120,.55),
-      0 0 18px rgba(255,200,40,.75),
-      0 0 42px rgba(212,175,55,.45),
-      0 14px 34px rgba(16,35,63,.18);
+    background:conic-gradient(from 210deg,#8a5a00,#ffd700 22%,#fff3b0 38%,#ffb700 55%,#ffe97a 72%,#b97e00 88%,#8a5a00);
+    box-shadow:var(--portrait-shadow);
   }
   .portrait img{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover;object-position:50% 22%}
   h1{
@@ -185,7 +181,7 @@
   .icon.threads,.icon.x,.icon.tiktok{background:#000;border-color:var(--icon-dark-border)}
   .icon.linkedin{background:#0a66c2;border-color:transparent}
   .icon.substack{background:#ff6719;border-color:transparent}
-  .icon.rumble{background:#85c742;border-color:transparent}
+  .icon.rumble{background:#85c742;border-color:transparent;color:#fff}
   .icon.blue{background:var(--icon-blue-bg);color:var(--blue-2)}
 
   /* Featured buttons: blue */
@@ -344,8 +340,8 @@
 
   <nav aria-label="Gabriel Aroboinonsen links">
 
-    <!-- 1 · Latest Video -->
-    <section aria-label="Latest video">
+    <!-- 1 · Featured -->
+    <section aria-label="Featured">
       <p class="group-label">Featured</p>
       <ul>
         <li>
@@ -353,7 +349,6 @@
             <span class="icon youtube" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             <span class="text">
               <span class="label">Watch &ldquo;Still Yours&rdquo;<span class="badge on-blue">Start here</span></span>
-              
             </span>
             <span class="arrow" aria-hidden="true">&#8599;</span>
           </a>
@@ -369,7 +364,7 @@
           <a class="link" href="https://pstaroboinonsen.substack.com/" target="_blank" rel="noopener">
             <span class="icon substack" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4.5h16v2.6H4zM4 9h16v2.6H4zM4 13.5h16V21l-8-4.4L4 21z"/></svg></span>
             <span class="text">
-              <span class="label">Read the Blog on Substack</span>
+              <span class="label">Subscribe on Substack — Read the Blog</span>
               <span class="sub">pstaroboinonsen.substack.com — writing to experience God &amp; find meaning</span>
             </span>
             <span class="arrow" aria-hidden="true">&#8599;</span>
@@ -415,7 +410,7 @@
             <span class="icon youtube" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
             <span class="text">
               <span class="label">Subscribe on YouTube</span>
-              <span class="sub">My YouTube channel — Pastor Gabriel · @pstaroboinonsen</span>
+              <span class="sub">My YouTube channel — @pstaroboinonsen</span>
             </span>
             <span class="arrow" aria-hidden="true">&#8599;</span>
           </a>
@@ -425,7 +420,7 @@
 
     <!-- 4 · Shop (Books merged in): the lead magnet is the only item here.
          Shop Now links to the hosted shop. Get Free Book is a placeholder
-         until the free copy link is connected:
+         ("available soon" toast) until the free copy link is connected:
          replace href="#" with the real URL and remove data-soon.
          Other resources are only listed here; they will be categorised
          in the store itself. -->
@@ -459,14 +454,11 @@
             <li>Movies</li>
             <li>Music</li>
           </ul>
-          
         </div>
       </div>
     </section>
 
-    <!-- 5 · Follow: WhatsApp Channel, Facebook,
-         Instagram, Threads, X, TikTok, LinkedIn, Substack, Rumble, YouTube last,
-         with the 3 latest videos under YouTube. -->
+    <!-- 5 · Follow -->
     <section aria-label="Follow on social media">
       <p class="group-label">Follow</p>
       <ul>
@@ -474,8 +466,8 @@
           <a class="link" href="https://whatsapp.com/channel/0029VaJwcn71noz7bLcPBh41" target="_blank" rel="noopener">
             <span class="icon whatsapp" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2.1-5.4A8.5 8.5 0 1 1 21 11.5z"/><path d="M9 9.2c.2 2.6 3.2 5.6 5.8 5.8l1.1-1.6 2.4 1.2c-.3 1.4-1.4 2.2-2.9 2C10.7 16 8 13.3 7.4 8.6c-.2-1.5.6-2.6 2-2.9l1.2 2.4z" fill="currentColor" stroke="none"/></svg></span>
             <span class="text">
-              <span class="label">Follow my WhatsApp Channel</span>
-              <span class="sub">Direct updates via WhatsApp</span>
+              <span class="label">Direct updates via WhatsApp</span>
+              <span class="sub">Daily encouragement on WhatsApp</span>
             </span>
             <span class="arrow" aria-hidden="true">&#8599;</span>
           </a>
@@ -534,7 +526,7 @@
         </li>
         <li>
           <a class="link" href="https://rumble.com/user/pstaroboinonsen" target="_blank" rel="noopener">
-            <span class="icon rumble" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span>
+            <span class="icon rumble" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3h9.2c3.4 0 5.8 2.2 5.8 5.4 0 2.4-1.3 4.2-3.3 5L20 21h-4.6l-3-7H9v7H5V3zm4 3.4v4.4h5c1.4 0 2.3-.9 2.3-2.2s-.9-2.2-2.3-2.2H9z"/></svg></span>
             <span class="text"><span class="label">Follow on Rumble</span><span class="sub">@pstaroboinonsen</span></span>
             <span class="arrow" aria-hidden="true">&#8599;</span>
           </a>
@@ -602,7 +594,7 @@
     document.querySelectorAll('[data-soon]').forEach(function (card) {
       card.addEventListener('click', function (event) {
         event.preventDefault();
-        toast.textContent = card.getAttribute('data-soon') || 'Get Free Book';
+        toast.textContent = card.getAttribute('data-soon') || 'Available soon.';
         toast.classList.add('show');
         clearTimeout(timer);
         timer = setTimeout(function () { toast.classList.remove('show'); }, 3200);
