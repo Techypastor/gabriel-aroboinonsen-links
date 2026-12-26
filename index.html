@@ -41,7 +41,7 @@
     --toast-bg:#10233f;
     --toast-ink:#ffffff;
     --toast-shadow:0 14px 36px rgba(16,35,63,.28);
-    --portrait-shadow:0 14px 34px rgba(16,35,63,.18),0 0 0 7px rgba(47,123,255,.14);
+    --portrait-shadow:0 0 0 4px rgba(255,215,0,.35),0 0 28px 8px rgba(255,196,0,.55),0 0 64px 18px rgba(255,170,0,.28),0 14px 34px rgba(16,35,63,.18);
     --book-border:rgba(29,111,224,.35);
     --book-shadow:0 14px 28px rgba(16,35,63,.22);
     --featured-shadow:0 12px 30px rgba(29,111,224,.30);
@@ -76,7 +76,7 @@
       --toast-bg:#0e2244;
       --toast-ink:#f2f6fd;
       --toast-shadow:0 14px 36px rgba(0,0,0,.55);
-      --portrait-shadow:0 14px 38px rgba(0,0,0,.5),0 0 0 7px rgba(47,123,255,.10);
+      --portrait-shadow:0 0 0 4px rgba(255,225,120,.45),0 0 32px 10px rgba(255,200,40,.65),0 0 76px 22px rgba(255,170,0,.35),0 14px 38px rgba(0,0,0,.5);
       --book-border:rgba(96,165,250,.5);
       --book-shadow:0 14px 28px rgba(0,0,0,.5);
       --featured-shadow:0 12px 30px rgba(47,123,255,.28);
@@ -102,8 +102,8 @@
   header{text-align:center}
   .portrait{
     width:118px;height:118px;margin:0 auto;
-    border-radius:50%;padding:3px;
-    background:linear-gradient(145deg,var(--blue-2),var(--blue) 45%,#1d4fa3);
+    border-radius:50%;padding:4px;
+    background:conic-gradient(from 210deg,#8a5a00,#ffd700 22%,#fff3b0 38%,#ffb700 55%,#ffe97a 72%,#b97e00 88%,#8a5a00);
     box-shadow:var(--portrait-shadow);
   }
   .portrait img{width:100%;height:100%;display:block;border-radius:50%;object-fit:cover;object-position:50% 22%}
